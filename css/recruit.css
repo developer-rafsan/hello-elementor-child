@@ -1,0 +1,132 @@
+/************************************ 
+header section animation start 
+*************************************/
+.fade-in {
+  --from-opacity: 0;
+  --to-opacity: 1;
+  --duration: 0.8;
+  --ease: ease-out;
+}
+
+.fade-in.header-logo {
+  --from-top: 80px;
+  --to-top: 0px;
+}
+
+.fade-in.header-button {
+  --from-top: 80px;
+  --to-top: 0px;
+}
+
+
+/************************************ 
+hero section animation start 
+*************************************/
+.fade-in.hero-image {
+  --from-top: 80px;
+  --to-top: 0px;
+}
+
+.fade-in.hero-text,
+.fade-in.hero-text1,
+.fade-in.hero-text2 {
+  --from-top: 80px;
+  --to-top: 0px;
+}
+
+.fade-in.hero-juich-left {
+  --from-left: -200px;
+  --to-left: 0px;
+}
+
+.fade-in.hero-button {
+  --from-top: 80px;
+  --to-top: 0px;
+}
+
+
+/************************************ 
+hero section scroll animation 
+*************************************/
+.scroll-effect.hero-image {
+  --yEnd: -150px;
+  --start: top 15%;
+  --end: bottom top;
+}
+
+
+.scroll-effect.hero-text {
+  --yEnd: -200px;
+  --start: top 20%;
+  --end: bottom top;
+}
+
+.scroll-effect.hero-text1 {
+  --yEnd: -200px;
+  --start: top 40%;
+  --end: bottom top;
+}
+
+.scroll-effect.hero-text2 {
+  --yEnd: -200px;
+  --start: top 40%;
+  --end: bottom top;
+}
+
+.scroll-effect.hero-juich-left {
+  --xEnd: -500px;
+  --start: top 0%;
+  --end: bottom top;
+	
+  --opacityEnd: 0.5;
+}
+
+.scroll-effect.juice-drop-animation {
+  --yEnd: 800px;
+  --start: top 30%;
+  --end: bottom top;
+}
+
+.scroll-effect.juice-drop-animation1 {
+  --yEnd: 100px;
+  --start: top 40%;
+  --end: bottom top;
+	
+  --scaleEnd: 0.5;
+}
+
+.scroll-effect.juice-drop-animation2 {
+  --xEnd: -100px;
+  --start: top 40%;
+  --end: bottom top;
+	
+  --opacityEnd: 0.5;
+}
+
+.scroll-effect.juice-drop-animation3 {
+  --yEnd: -100px;
+  --start: top 40%;
+  --end: bottom top;
+	
+  --opacityEnd: 0.5;
+}
+
+
+
+/************************************ 
+scroll-effect Highlight Video section animation 
+*************************************/
+.split-text .letter {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.split-text.highlight-heading {
+  --animationStart: 80%;
+}
+
+.scroll-effect.highlight-cap {
+  --rotateEnd: 360deg;
+  --start: top 100%;
+  --end: bottom 80%;
+}

@@ -1,0 +1,17 @@
+/*
+ Theme Name:   Hello Elementor Child 3.0
+ Theme URI:    
+ Description:  Child theme for Hello Elementor with GSAP Animations.
+ Author:       Jahid Islam Rafsan
+ Author URI:   https://portfolio-client-y9gw.onrender.com/
+ Template:     hello-elementor
+ Version:      3.0.0
+ Text Domain:  hello-elementor-child
+*/
+
+
+
+/* site hidden for gsap load after gsap load site is visible */
+body {
+  opacity: 0
+}
