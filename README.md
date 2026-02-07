@@ -40,7 +40,7 @@ The project focuses on smooth scrolling, interactive animations, and a premium u
 
 ## 🖼️ Project Preview
 
-![Juice Salute Homepage](screenshot.png)
+![Juice Salute Homepage](project_image.png)
 
 
 # hello-elementor-child
