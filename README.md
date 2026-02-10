@@ -1,4 +1,4 @@
-# Juice Salute – Animated Website (GSAP + WordPress)
+# Animated Website (GSAP + WordPress)
 
 A modern, animation website built using **WordPress**, **Elementor**, and **GSAP (GreenSock Animation Platform)**.  
 The project focuses on smooth scrolling, interactive animations, and a premium user experience.
